@@ -1,7 +1,7 @@
 ---
 layout: default
 title: RectioVerba 개인정보 처리방침
-permalink: /rectioverba/privacy/
+permalink: /legal/rectioverba/privacy/
 ---
 
 # RectioVerba 개인정보 처리방침

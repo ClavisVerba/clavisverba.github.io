@@ -5,4 +5,4 @@ title: ClavisVerba
 
 # ClavisVerba
 
-- [RectioVerba](./rectioverba/)
+- [RectioVerba](./legal/rectioverba/)

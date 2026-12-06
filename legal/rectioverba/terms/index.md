@@ -1,7 +1,7 @@
 ---
 layout: default
 title: RectioVerba 이용약관
-permalink: /rectioverba/terms/
+permalink: /legal/rectioverba/terms/
 ---
 
 # RectioVerba 이용약관

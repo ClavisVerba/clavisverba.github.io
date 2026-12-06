@@ -1,7 +1,7 @@
 ---
 layout: default
 title: RectioVerba
-permalink: /rectioverba/
+permalink: /legal/rectioverba/
 ---
 
 # RectioVerba
